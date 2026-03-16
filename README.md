@@ -155,8 +155,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For any inquiries or collaboration opportunities, feel free to reach out:
 
 - **GitHub:** [@yourusername](https://github.com/yourusername)
-- **Email:** your.email@example.com
-
----
+- **Email:** alqadybdallt97@gmail.com
 
 ⭐ If you find this project interesting, don't forget to give it a star!
