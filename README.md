@@ -1,6 +1,6 @@
 # Kharij Platform 🎓
 
-![Project Banner](https://via.placeholder.com/1200x400/10b981/ffffff?text=Kharij+Platform)
+
 
 ## 📌 Overview
 
